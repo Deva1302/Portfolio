@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Devanshi Srivastava — Portfolio</title>
+  <meta name="description" content="Portfolio of Devanshi Srivastava — Software Developer" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/styles.css" />
+</head>
+<body>
+  <header class="container">
+    <nav class="nav">
+      <a class="brand" href="#home">DS</a>
+      <button class="menu-toggle" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="home" class="hero container">
+    <div class="hero-text">
+      <h1>Hi, I'm <span class="accent">Devanshi</span> 👋</h1>
+      <p class="subtitle">Second-year CSE student focused on <strong>DSA</strong>, <strong>full‑stack web</strong>, and building delightful, performant apps.</p>
+      <div class="cta">
+        <a href="#projects" class="btn primary">View Projects</a>
+        <a href="assets/Devanshi_Srivastava_Resume.pdf" class="btn ghost">Download Resume</a>
+      </div>
+      <div class="socials">
+        <a aria-label="GitHub" href="https://github.com/Deva1302" target="_blank" rel="noopener">GitHub</a>
+        <a aria-label="LinkedIn" href="https://www.linkedin.com/in/devanshi-srivastava-41b062307/" target="_blank" rel="noopener">LinkedIn</a>
+        <a aria-label="Email" href="devanshi.srivastava1302@gmail.com" target="_blank" rel="noopener">Email</a>
+      </div>
+    </div>
+    <div class="hero-art" aria-hidden="true">
+      <div class="blob"></div>
+      <img src="assets/avatar.svg" alt="Avatar illustration" class="avatar" />
+    </div>
+  </main>
+
+  <section id="about" class="section container">
+    <h2>About</h2>
+    <p>
+      I'm a developer who enjoys turning ideas into real, user‑friendly products. Recently, I’ve been
+      exploring <strong>One Piece‑themed UI</strong>, <strong>system design basics</strong>, and <strong>React + Node</strong>.
+      I’m actively seeking internships and collaborative projects.
+    </p>
+    <ul class="highlights">
+      <li>🏆 Built 3+ academic projects and mini‑apps</li>
+      <li>🧠 Comfortable with OOP, Git/GitHub, and REST APIs</li>
+      <li>📚 Coursework: DSA, OS, COA, APP</li>
+    </ul>
+  </section>
+
+  <section id="skills" class="section container">
+    <h2>Skills</h2>
+    <div class="chips">
+      <span class="chip">C++ (DSA)</span>
+      <span class="chip">Java</span>
+      <span class="chip">HTML</span>
+      <span class="chip">CSS</span>
+      <span class="chip">JavaScript</span>
+      <span class="chip">React</span>
+      <span class="chip">Node.js</span>
+      <span class="chip">Git & GitHub</span>
+    </div>
+  </section>
+
+  <section id="projects" class="section container">
+    <h2>Projects</h2>
+    <div id="projectGrid" class="grid"></div>
+  </section>
+
+  <section id="contact" class="section container">
+    <h2>Contact</h2>
+    <p>Have an opportunity or want to collaborate? Reach out!</p>
+    <form class="contact-form" id="contactForm">
+      <div class="row">
+        <input type="text" name="name" placeholder="Your name" required />
+        <input type="email" name="email" placeholder="Email" required />
+      </div>
+      <textarea name="message" rows="5" placeholder="Your message" required></textarea>
+      <button class="btn primary" type="submit">Send</button>
+      <p id="formStatus" class="status" role="status" aria-live="polite"></p>
+    </form>
+  </section>
+
+  <footer class="footer container">
+    <p>© <span id="year"></span> Devanshi Srivastava. Built with ❤️ and vanilla JS. </p>
+  </footer>
+
+  <script src="assets/projects.js"></script>
+  <script src="assets/script.js"></script>
+</body>
+</html>
